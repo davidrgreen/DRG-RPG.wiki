@@ -36,11 +36,11 @@ Use: Filter the notification message shown when a player first joins a guild.
 
 Example:
 ```
-function drgrpg_join_new_guild( $message, $guild_name ) {
+function prefix_leave_guild_message( $message, $guild_name ) {
 	return sprintf(
-		__( 'Hey! Welcome to the %s Guild!', 'my-theme' ),
+		__( 'Gonna miss you in the %s Guild, but you can always come back at the same level.', 'my-theme' ),
 		$guild_name
 	);
 }
-add_filter( 'drgrpg_join_new_guild_message', 'prefix_join_new_guild', 10, 2 );
+add_filter( 'drgrpg_leave_guild_message', 'prefix_leave_guild_message', 10, 2 );
 ```
