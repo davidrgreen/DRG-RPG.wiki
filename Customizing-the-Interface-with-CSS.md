@@ -1,4 +1,4 @@
-In an effort to make styling the game interface easy I'm aiming to give everything its own class so you can target specific elements without fighting CSS specificity too much.
+In an effort to make styling the game interface easy I'm aiming to give everything its own class so you can target specific elements without fighting CSS specificity too much. I've grouped and listed the CSS classes below.
 
 ## Main Menu Buttons
 - **drgrpg-mainMenu__button** - All buttons in the main menu.
