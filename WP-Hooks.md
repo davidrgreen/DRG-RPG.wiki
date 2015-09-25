@@ -21,18 +21,18 @@ add_filter( 'drgrpg_join_new_guild_message', 'prefix_join_new_guild_message', 10
 Use: Filter the notification message shown when a player rejoins a guild they were previously a member of.
 Example:
 ```
-function prefix_join_old_guild( $message, $guild_name, $guild_level ) {
+function prefix_join_old_guild_message( $message, $guild_name, $guild_level ) {
 	return sprintf(
 		 __( 'Welcome back to the %s Guild! You\'re still at level %d of course!', 'my-theme' ),
 		$guild_name,
 		$guild_level
 	);
 }
-add_filter( 'drgrpg_join_old_guild_message', 'prefix_join_old_guild', 10, 3 );
+add_filter( 'drgrpg_join_old_guild_message', 'prefix_join_old_guild_message', 10, 3 );
 ```
 
 ## drgrpg_leave_guild_message
-Use: Filter the notification message shown when a player first joins a guild.
+Use: Filter the notification message shown when a player leaves a guild.
 
 Example:
 ```
@@ -43,4 +43,19 @@ function prefix_leave_guild_message( $message, $guild_name ) {
 	);
 }
 add_filter( 'drgrpg_leave_guild_message', 'prefix_leave_guild_message', 10, 2 );
+```
+
+## drgrpg_new_guild_level_message
+Use: Filter the notification message shown when player gains a new guild level.
+
+Example:
+```
+function prefix_new_guild_level_message( $message, $guild_name, $guild_level ) {
+	return sprintf(
+		 __( 'Awesome! You are now level %d in the %s Guild!', 'my-theme' ),
+		$guild_level,
+		$guild_name
+	);
+}
+add_filter( 'drgrpg_new_guild_level_message', 'prefix_new_guild_level_message', 10, 3 );
 ```
