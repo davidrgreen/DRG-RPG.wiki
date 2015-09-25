@@ -1,8 +1,26 @@
 # Filters
 The majority of the game's text is able to be changed through JavaScript, and all of it may be able to in the future, but for now some of the text must be changed with WordPress filters. They are all listed below with examples of their use.
 
-In all the examples, make sure to change prefix_ to the function prefix you're using and 'my-theme' to your text domain.
+In all the examples, make sure to change prefix_ to the function prefix you're using and 'text-domain' to your text domain.
 
+## General Game Filters
+
+### drgrpg_login_required
+Use: Filter the message shown to users when they visit a page using the drg-game-window shortcode they are not logged in.
+
+Example:
+```
+function prefix_login_required_message( $message ) {
+	return sprintf(
+		wp_kses(
+			__( 'Sorry, but you have to <a href="%s">login</a> before you can play the game.', 'text-domain' ),
+			array( 'a' => array( 'href' => array() ) )
+		),
+		esc_url( wp_login_url( get_permalink() ) )
+	);
+}
+add_filter( 'drgrpg_login_required', 'prefix_login_required_message' );
+```
 ## Guild Related Filters
 
 ### drgrpg_join_new_guild_message
@@ -12,7 +30,7 @@ Example:
 ```
 function prefix_join_new_guild_message( $message, $guild_name ) {
 	return sprintf(
-		__( 'Hey! Welcome to the %s Guild!', 'my-theme' ),
+		__( 'Hey! Welcome to the %s Guild!', 'text-domain' ),
 		$guild_name
 	);
 }
@@ -25,7 +43,7 @@ Example:
 ```
 function prefix_join_old_guild_message( $message, $guild_name, $guild_level ) {
 	return sprintf(
-		 __( 'Welcome back to the %s Guild! You\'re still at level %d of course!', 'my-theme' ),
+		 __( 'Welcome back to the %s Guild! You\'re still at level %d of course!', 'text-domain' ),
 		$guild_name,
 		$guild_level
 	);
@@ -40,7 +58,7 @@ Example:
 ```
 function prefix_leave_guild_message( $message, $guild_name ) {
 	return sprintf(
-		__( 'Gonna miss you in the %s Guild, but you can always come back at the same level.', 'my-theme' ),
+		__( 'Gonna miss you in the %s Guild, but you can always come back at the same level.', 'text-domain' ),
 		$guild_name
 	);
 }
@@ -54,7 +72,7 @@ Example:
 ```
 function prefix_new_guild_level_message( $message, $guild_name, $guild_level ) {
 	return sprintf(
-		 __( 'Awesome! You are now level %d in the %s Guild!', 'my-theme' ),
+		 __( 'Awesome! You are now level %d in the %s Guild!', 'text-domain' ),
 		$guild_level,
 		$guild_name
 	);
@@ -71,7 +89,7 @@ Example:
 ```
 function prefix_new_skill_message( $message, $skill_name ) {
 	return sprintf(
-		__( 'You now know the %s skill.', 'my-theme' ),
+		__( 'You now know the %s skill.', 'text-domain' ),
 		$skill_name
 	);
 }
@@ -87,7 +105,7 @@ Example:
 ```
 function prefix_not_enough_gold_message( $message, $price ) {
 	return sprintf(
-		__( 'The price is %s gold. Try again when you have more money.', 'my-theme' ),
+		__( 'The price is %s gold. Try again when you have more money.', 'text-domain' ),
 		$price
 	);
 }
@@ -101,7 +119,7 @@ Example:
 ```
 function prefix_bought_item_message( $message, $item, $price ) {
 	return sprintf(
-		__( 'Here you go! You bought a %s for only %s gold.', 'my-theme' ),
+		__( 'Here you go! You bought a %s for only %s gold.', 'text-domain' ),
 		$item,
 		$price
 	);
