@@ -79,6 +79,7 @@ add_filter( 'drgrpg_new_skill_message', 'prefix_new_skill_message', 10, 2 );
 ```
 
 ## Item Related Filters
+
 ### drgrpg_not_enough_gold_message
 Use: Filter the message shown when a player tries to buy an item but doesn't have enough gold.
 
@@ -91,4 +92,19 @@ function prefix_not_enough_gold_message( $message, $price ) {
 	);
 }
 add_filter( 'drgrpg_not_enough_gold_message', 'prefix_not_enough_gold_message', 10, 2 );
+```
+
+### drgrpg_bought_item_message
+Use: Filter the message shown when a player successfully purchases a new item.
+
+Example:
+```
+function prefix_bought_item_message( $message, $item, $price ) {
+	return sprintf(
+		__( 'Here you go! You bought a %s for only %s gold.', 'my-theme' ),
+		$item,
+		$price
+	);
+}
+add_filter( 'drgrpg_bought_item_message', 'prefix_bought_item_message', 10, 3 );
 ```
