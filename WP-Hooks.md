@@ -21,6 +21,43 @@ function prefix_login_required_message( $message ) {
 }
 add_filter( 'drgrpg_login_required', 'prefix_login_required_message' );
 ```
+
+## Combat Related Filters
+Combat will be changing quite a bit in the future, but a few filters exist to alter the damage players and enemies do to each other. This can be used to alter the difficulty level or make admin players take no damage from monsters.
+
+### drgrpg_enemy_attack_power
+Use: Alter the power of enemy's attack. This will still be lowered by player's defense.
+
+Example:
+```
+function prefix_alter_enemy_attack_power( $attack_power ) {
+	return $attack_power * 0.5;
+}
+add_filter( 'drgrpg_enemy_attack_power', 'prefix_alter_enemy_attack_power' );
+```
+
+### drgrpg_player_attack_power
+Use: Alter the power of player's normal attacks. This will still be lowered by enemy's defense.
+
+Example:
+```
+function prefix_alter_player_attack_power( $attack_power ) {
+	return $attack_power * 1.25;
+}
+add_filter( 'drgrpg_player_attack_power', 'prefix_alter_player_attack_power' );
+```
+
+### drgrpg_player_skill_attack_power
+Use: Alter the power of player's attacks using skills. This will still be lowered by enemy's defense.
+
+Example:
+```
+function prefix_alter_player_skill_attack_power( $attack_power ) {
+	return $attack_power * 10;
+}
+add_filter( 'drgrpg_player_skill_attack_power', 'prefix_alter_player_skill_attack_power' );
+```
+
 ## Guild Related Filters
 
 ### drgrpg_join_new_guild_message
