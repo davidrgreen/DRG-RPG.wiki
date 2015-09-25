@@ -3,7 +3,9 @@ The majority of the game's text is able to be changed through JavaScript, and al
 
 In all the examples, make sure to change prefix_ to the function prefix you're using and 'my-theme' to your text domain.
 
-## drgrpg_join_new_guild_message
+## Guild Related Filters
+
+### drgrpg_join_new_guild_message
 Use: Filter the notification message shown when a player first joins a guild.
 
 Example:
@@ -17,7 +19,7 @@ function prefix_join_new_guild_message( $message, $guild_name ) {
 add_filter( 'drgrpg_join_new_guild_message', 'prefix_join_new_guild_message', 10, 2 );
 ```
 
-## drgrpg_join_old_guild_message
+### drgrpg_join_old_guild_message
 Use: Filter the notification message shown when a player rejoins a guild they were previously a member of.
 Example:
 ```
@@ -31,7 +33,7 @@ function prefix_join_old_guild_message( $message, $guild_name, $guild_level ) {
 add_filter( 'drgrpg_join_old_guild_message', 'prefix_join_old_guild_message', 10, 3 );
 ```
 
-## drgrpg_leave_guild_message
+### drgrpg_leave_guild_message
 Use: Filter the notification message shown when a player leaves a guild.
 
 Example:
@@ -45,7 +47,7 @@ function prefix_leave_guild_message( $message, $guild_name ) {
 add_filter( 'drgrpg_leave_guild_message', 'prefix_leave_guild_message', 10, 2 );
 ```
 
-## drgrpg_new_guild_level_message
+### drgrpg_new_guild_level_message
 Use: Filter the notification message shown when player gains a new guild level.
 
 Example:
@@ -58,4 +60,20 @@ function prefix_new_guild_level_message( $message, $guild_name, $guild_level ) {
 	);
 }
 add_filter( 'drgrpg_new_guild_level_message', 'prefix_new_guild_level_message', 10, 3 );
+```
+
+## Skill Related Filters
+
+### drgrpg_new_skill_message
+Use: Filter the message shown when a player learns a new skill.
+
+Example:
+```
+function prefix_new_skill_message( $message, $skill_name ) {
+	return sprintf(
+		__( 'You now know the %s skill.', 'my-theme' ),
+		$skill_name
+	);
+}
+add_filter( 'drgrpg_new_skill_message', 'prefix_new_skill_message', 10, 2 );
 ```
