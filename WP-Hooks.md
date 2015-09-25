@@ -77,3 +77,18 @@ function prefix_new_skill_message( $message, $skill_name ) {
 }
 add_filter( 'drgrpg_new_skill_message', 'prefix_new_skill_message', 10, 2 );
 ```
+
+## Item Related Filters
+### drgrpg_not_enough_gold_message
+Use: Filter the message shown when a player tries to buy an item but doesn't have enough gold.
+
+Example:
+```
+function prefix_not_enough_gold_message( $message, $price ) {
+	return sprintf(
+		__( 'The price is %s gold. Try again when you have more money.', 'my-theme' ),
+		$price
+	);
+}
+add_filter( 'drgrpg_not_enough_gold_message', 'prefix_not_enough_gold_message', 10, 2 );
+```
