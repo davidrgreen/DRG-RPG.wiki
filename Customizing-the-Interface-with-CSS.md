@@ -21,8 +21,8 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 
 - **drgrpg-playerIdentity** - Container for the player avatar, name, and guild.
 - **drgrpg-playerAvatar** - The image tag of the player avatar.
-- **drgrpg-playerName**
-- **drgrpg-playerGuild**
+- **drgrpg-playerName** - Player's name.
+- **drgrpg-playerGuild** - Player's current guild and guild level. 
 
 ### Player Stats
 
@@ -171,3 +171,38 @@ The combat results are shown after a battle is completed. Different types of res
 - **drgrpg-itemsList__item__stats__attack__value** - Attack stat's value.
 - **drgrpg-itemsList__item__stats__defense__label** - Defense stat's label.
 - **drgrpg-itemsList__item__stats__defense__value** - Defense stat's value.
+
+### Achievements Screen
+Player is shown all achievements, but if they have not earned the achievement they will only be shown the achievement title and a placeholder such as '---' in place of the achievement's content.
+
+- **achievementList__header** - Header above the achievements list.
+- **drgrpg-achievementList** - List of achievements.
+- **drgrpg-achievementList__achievement** - Individual achievement.
+- **drgrpg-achievementList__name** - Name of the achievement.
+- **drgrpg-achievementList__name--new** - Name of a newly earned achievement It is only in this state the first time the achievements list is viewed after earning the new achievement.
+- **drgrpg-achievementList__name--unearned** - Name of an unearned achievement.
+- **drgrpg-achievementList__content** - Content/description of the achievement.
+- **drgrpg-achievementList__content--new** - Content of a newly earned achievement.
+- **drgrpg-achievementList__content--unearned** - Content of an unearned achievement. This will be the placeholder defined in the JS. --- by default.
+
+## Notifications
+
+- **drgrpg-notifications** - Container for all notifications.
+- **drgrpg-notifications__message** - The container of an individual notification.
+- **drgrpg-notifications__message__text** - The text of the notification.
+- **drgrpg-notifications__dismissLink** - The dismiss link for the notification. This should be noticeable, though clicking anywhere on the notification will dismiss it.
+
+### Types of Notifications
+Each notification is assigned a different type.
+
+- **drgrpg-notifications__message--error** - General errors.
+- **drgrpg-notifications__message--goodNews** - General good news.
+- **drgrpg-notifications__message--guild** - Pertains to player guild.
+- **drgrpg-notifications__message--skill** - Pertains to player skills.
+- **drgrpg-notifications__message--achievement** - Pertains to earning an achievement.
+
+## Processing Bar
+This is the bar that is displayed along the top of the screen when the game is waiting for the next turn to occur.
+
+- **drgrpg-processingBar** - The entire processing bar.
+- **drgrpg-processingBar--error** - Processing bar is in an error state. Probably had trouble contacting the server.
