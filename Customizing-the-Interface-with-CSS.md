@@ -14,6 +14,8 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 - **drgrpg-mainMenu__journal**
 - **drgrpg-mainMenu__skills**
 
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+
 ## Player Info
 - **drgrpg-playerInfo** - Container for the player identity and player stats sections.
 
@@ -23,6 +25,8 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 - **drgrpg-playerAvatar** - The image tag of the player avatar.
 - **drgrpg-playerName** - Player's name.
 - **drgrpg-playerGuild** - Player's current guild and guild level. 
+
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
 
 ### Player Stats
 
@@ -67,6 +71,8 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-playerStats__gold__label**
 - **drgrpg-playerStats__gold__value**
 
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+
 ## Main Game Window
 
 - **drgrpg-lookingAt** - Contains the main game screen. Its content changes to display the current room, items, combat, or whatever needs to be shown.
@@ -91,6 +97,8 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-roomActions__action_list**
 - **drgrpg-roomActions__npc__header**
 - **drgrpg-roomActions__npc_list**
+
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
 
 ### Combat Screen
 
@@ -139,6 +147,8 @@ The combat results are shown after a battle is completed. Different types of res
 - **drgrpg-combatResults__message--playerDefeated** - Message for player being defeated.
 - **drgrpg-combatResults__message--playerSkillUsed** - Message for player using a skill in combat.
 
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+
 ### Items Screen
 
 #### Equipment List
@@ -185,6 +195,8 @@ Player is shown all achievements, but if they have not earned the achievement th
 - **drgrpg-achievementList__content--new** - Content of a newly earned achievement.
 - **drgrpg-achievementList__content--unearned** - Content of an unearned achievement. This will be the placeholder defined in the JS. --- by default.
 
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+
 ## Room Environments
 Each room is assign an environment type, and that in turn assigns a CSS class to the page's body tag. This allows customizing the style of every element on the page based on the environment type the player is currently within. The CSS class format is drgrpg-environment-{name}
 
@@ -197,6 +209,8 @@ Each room is assign an environment type, and that in turn assigns a CSS class to
 - **drgrpg-environment-snow** - Snow
 - **drgrpg-environment-space** - Space
 - **drgrpg-environment-underwater** - Underwater
+
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
 
 ## Notifications
 
@@ -213,6 +227,8 @@ Each notification is assigned a different type.
 - **drgrpg-notifications__message--guild** - Pertains to player guild.
 - **drgrpg-notifications__message--skill** - Pertains to player skills.
 - **drgrpg-notifications__message--achievement** - Pertains to earning an achievement.
+
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
 
 ## Processing Bar
 This is the bar that is displayed along the top of the screen when the game is waiting for the next turn to occur.
