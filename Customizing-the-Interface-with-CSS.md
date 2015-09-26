@@ -111,7 +111,9 @@ Each stat can have the CSS for its label and value manipulated individually.
 #### Enemies
 - **drgrpg-enemies** - List of all enemies being faced in combat (ul element).
 - **drgrpg-enemy** - Item (li element) in list of enemies.
+- **drgrpg-enemy--defeated** - Enemy has been defeated.
 - **drgrpg-enemy__name** - Enemy's name.
+- **drgrpg-enemy__image** - Enemy's image.
 - **drgrpg-enemyHPContainer** - HP container. As the enemy loses HP more of this is shown, so it is both a container and its background color represents lost HP.
 - **drgrpg-enemyHP** - Bar representing current HP.
 - **drgrpg-enemyHPNumber** - Container for the HP text label and number of HP.
@@ -125,3 +127,16 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-enemy__3**
 - **drgrpg-enemy__4**
 - **drgrpg-enemy__5** - Sixth enemy
+
+#### Combat Results
+The combat results are shown after a battle is completed. Different types of result messages can be styled differently.
+
+- **drgrpg-combatResults** - Container for the combat results.
+- **drgrpg-combatResults__header** - Header above the combat results.
+- **drgrpg-combatResults__message** - All messages shown in combat results.
+- **drgrpg-combatResults__message--monsterDefeated** - Message for monster being defeated.
+- **drgrpg-combatResults__message--playerFlee** - Message for player fleeing the battle.
+- **drgrpg-combatResults__message--playerDefeated** - Message for player being defeated.
+- **drgrpg-combatResults__message--playerSkillUsed** - Message for player using a skill in combat.
+
+### Items Screen
