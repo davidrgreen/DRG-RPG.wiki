@@ -1,5 +1,7 @@
 In an effort to make styling the game interface easy I'm aiming to give everything its own class so you can target specific elements without fighting CSS specificity too much. It loosely follows BEM rules, for the most part. I've grouped and listed the CSS classes below.
 
+**Note:** Currently the plugin only loads bare bones CSS that I've used during testing, but all these CSS classes are available to use.
+
 # CSS - Table of Contents
 - [Main Menu Buttons](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#main-menu-buttons)
   - [Specific Buttons in the Main Menu](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#specific-buttons-in-the-main-menu)
