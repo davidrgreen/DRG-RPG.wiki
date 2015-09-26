@@ -26,12 +26,43 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 
 ### Player Stats
 
+- **drgrpg-playerStats** - Container for the player HP, MP, and stats.
+
+#### HP
+
 - **drgrpg-playerHPContainer** - HP container. As the player loses HP more of this is shown, so it is both a container and its background color represents lost HP.
 - **drgrpg-playerHP** - Bar representing current HP. Easiest modification is changing its background color.
 - **drgrpg-playerHPNumber** - Container for the HP text label and number of HP.
 - **drgrpg-playerHPNumber__label** - By default it HP:
 - **drgrpg-playerHPNumber__value** - The current and max HP text. - 50/50
+
+#### MP
+
 - **drgrpg-playerMP** - Bar representing current MP. Easiest modification is changing its background color.
 - **drgrpg-playerMPNumber** - Container for the HP text label and number of MP.
 - **drgrpg-playerMPNumber__label** - By default it is MP:
 - **drgrpg-playerMPNumber__value** - The current and max MP text. - 50/50
+
+#### All Stats
+
+- **drgrpg-playerStats__label** - Affects the label of every player stat.
+- **drgrpg-playerStats__value** - Affects the value of every player stat.
+
+#### Individual Stats
+
+Each stat can have the CSS for its label and value manipulated individually.
+
+- **drgrpg-playerStats__str__label**
+- **drgrpg-playerStats__str__value**
+- **drgrpg-playerStats__dex__label**
+- **drgrpg-playerStats__dex__value**
+- **drgrpg-playerStats__int__label**
+- **drgrpg-playerStats__int__value**
+- **drgrpg-playerStats__attack__label**
+- **drgrpg-playerStats__attack__value**
+- **drgrpg-playerStats__defense__label**
+- **drgrpg-playerStats__defense__value**
+- **drgrpg-playerStats__xp__label**
+- **drgrpg-playerStats__xp__value**
+- **drgrpg-playerStats__gold__label**
+- **drgrpg-playerStats__gold__value**
