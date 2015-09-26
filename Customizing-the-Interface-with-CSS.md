@@ -109,3 +109,19 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-combatSkills__skill** - The list items (li element) in the Combat Skills list.
 
 #### Enemies
+- **drgrpg-enemies** - List of all enemies being faced in combat (ul element).
+- **drgrpg-enemy** - Item (li element) in list of enemies.
+- **drgrpg-enemy__name** - Enemy's name.
+- **drgrpg-enemyHPContainer** - HP container. As the enemy loses HP more of this is shown, so it is both a container and its background color represents lost HP.
+- **drgrpg-enemyHP** - Bar representing current HP.
+- **drgrpg-enemyHPNumber** - Container for the HP text label and number of HP.
+- **drgrpg-enemyHPNumber__label** - By default it HP:
+- **drgrpg-enemyHPNumber__value** - The current and max HP text. - 50/50
+
+##### Target Specific Enemies
+- **drgrpg-enemy__0** - First enemy, first item (li element) in list of enemies.
+- **drgrpg-enemy__1**
+- **drgrpg-enemy__2**
+- **drgrpg-enemy__3**
+- **drgrpg-enemy__4**
+- **drgrpg-enemy__5** - Sixth enemy
