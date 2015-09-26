@@ -1,5 +1,33 @@
 In an effort to make styling the game interface easy I'm aiming to give everything its own class so you can target specific elements without fighting CSS specificity too much. It loosely follows BEM rules, for the most part. I've grouped and listed the CSS classes below.
 
+# CSS - Table of Contents
+- [Main Menu Buttons](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#main-menu-buttons)
+  - [Specific Buttons in the Main Menu](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#specific-buttons-in-the-main-menu)
+- [Player Info](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#player-info)
+  - [Player Identity](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#player-identity)
+  - [Player Stats](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#player-stats)
+    - [HP](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#hp)
+    - [MP](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#mp)
+    - [All Stats](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#all-stats)
+    - [Individual Stats](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#individual-stats)
+- [Main Game Window](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#main-game-window)
+  - [Room / Map Screen](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#room--map-screen)
+    - [Specific Room Action Lists](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#specific-room-action-lists)
+  - [Combat Screen](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#combat-screen)
+    - [Combat Buttons](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#combat-buttons)
+    - [Combat Skills](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#combat-skills)
+    - [Enemies](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#enemies)
+      - [Target Specific Enemies](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#target-specific-enemies)
+    - [Combat Results](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#combat-results)
+  - [Items Screen](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#items-screen)
+    - [Equipment List](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#equipment-list)
+    - [Items / Inventory List](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#items--inventory-list)
+  - [Achievements Screen](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#achievements-screen)
+- [Room Environments](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#room-environments)
+- [Notifications](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#notifications)
+  - [Types of Notifications](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#types-of-notifications)
+- [Processing Bar](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#processing-bar)
+
 ## Main Menu Buttons
 - **drgrpg-mainMenu** - Main menu container.
 - **drgrpg-mainMenu__button** - Every button in the main menu.
@@ -71,7 +99,7 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-playerStats__gold__label**
 - **drgrpg-playerStats__gold__value**
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ## Main Game Window
 
@@ -98,7 +126,7 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-roomActions__npc__header**
 - **drgrpg-roomActions__npc_list**
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ### Combat Screen
 
@@ -147,7 +175,7 @@ The combat results are shown after a battle is completed. Different types of res
 - **drgrpg-combatResults__message--playerDefeated** - Message for player being defeated.
 - **drgrpg-combatResults__message--playerSkillUsed** - Message for player using a skill in combat.
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ### Items Screen
 
@@ -195,7 +223,7 @@ Player is shown all achievements, but if they have not earned the achievement th
 - **drgrpg-achievementList__content--new** - Content of a newly earned achievement.
 - **drgrpg-achievementList__content--unearned** - Content of an unearned achievement. This will be the placeholder defined in the JS. --- by default.
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ## Room Environments
 Each room is assign an environment type, and that in turn assigns a CSS class to the page's body tag. This allows customizing the style of every element on the page based on the environment type the player is currently within. The CSS class format is drgrpg-environment-{name}
@@ -210,7 +238,7 @@ Each room is assign an environment type, and that in turn assigns a CSS class to
 - **drgrpg-environment-space** - Space
 - **drgrpg-environment-underwater** - Underwater
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ## Notifications
 
@@ -228,10 +256,12 @@ Each notification is assigned a different type.
 - **drgrpg-notifications__message--skill** - Pertains to player skills.
 - **drgrpg-notifications__message--achievement** - Pertains to earning an achievement.
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ## Processing Bar
 This is the bar that is displayed along the top of the screen when the game is waiting for the next turn to occur.
 
 - **drgrpg-processingBar** - The entire processing bar.
 - **drgrpg-processingBar--error** - Processing bar is in an error state. Probably had trouble contacting the server.
+
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
