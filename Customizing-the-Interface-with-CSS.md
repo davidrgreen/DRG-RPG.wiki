@@ -273,6 +273,8 @@ Each room is assign an environment type, and that in turn assigns a CSS class to
 - **drgrpg-notifications__message__text** - The text of the notification.
 - **drgrpg-notifications__dismissLink** - The dismiss link for the notification. This should be noticeable, though clicking anywhere on the notification will dismiss it.
 
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
+
 ### Types of Notifications
 Each notification is assigned a different type.
 
