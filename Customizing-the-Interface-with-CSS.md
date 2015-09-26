@@ -14,4 +14,24 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 - **drgrpg-mainMenu__journal**
 - **drgrpg-mainMenu__skills**
 
-## Player Identity
+## Player Info
+- **drgrpg-playerInfo** - Container for the player identity and player stats sections.
+
+### Player Identity
+
+- **drgrpg-playerIdentity** - Container for the player avatar, name, and guild.
+- **drgrpg-playerAvatar** - The image tag of the player avatar.
+- **drgrpg-playerName**
+- **drgrpg-playerGuild**
+
+### Player Stats
+
+- **drgrpg-playerHPContainer** - HP container. As the player loses HP more of this is shown, so it is both a container and its background color represents lost HP.
+- **drgrpg-playerHP** - Bar representing current HP. Easiest modification is changing its background color.
+- **drgrpg-playerHPNumber** - Container for the HP text label and number of HP.
+- **drgrpg-playerHPNumber__label** - By default it HP:
+- **drgrpg-playerHPNumber__value** - The current and max HP text. - 50/50
+- **drgrpg-playerMP** - Bar representing current MP. Easiest modification is changing its background color.
+- **drgrpg-playerMPNumber** - Container for the HP text label and number of MP.
+- **drgrpg-playerMPNumber__label** - By default it is MP:
+- **drgrpg-playerMPNumber__value** - The current and max MP text. - 50/50
