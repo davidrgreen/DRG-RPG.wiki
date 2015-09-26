@@ -1,4 +1,4 @@
-In an effort to make styling the game interface easy I'm aiming to give everything its own class so you can target specific elements without fighting CSS specificity too much. I've grouped and listed the CSS classes below.
+In an effort to make styling the game interface easy I'm aiming to give everything its own class so you can target specific elements without fighting CSS specificity too much. It loosely follows BEM rules, for the most part. I've grouped and listed the CSS classes below.
 
 ## Main Menu Buttons
 - **drgrpg-mainMenu** - Main menu container.
@@ -66,3 +66,46 @@ Each stat can have the CSS for its label and value manipulated individually.
 - **drgrpg-playerStats__xp__value**
 - **drgrpg-playerStats__gold__label**
 - **drgrpg-playerStats__gold__value**
+
+## Main Game Window
+
+- **drgrpg-lookingAt** - Contains the main game screen. Its content changes to display the current room, items, combat, or whatever needs to be shown.
+
+### Room / Map Screen
+
+- **drgrpg-roomDescription** - The room's description, as well as the text shown when interacting with a room object (examine, talk to, etc.)
+- **drgrpg-roomActions** - Container for all the possible actions shown in the room.
+- **drgrpg-roomActions__header** - The headers for every group of room actions.
+- **drgrpg-roomActions__list** - All the lists of room actions (this is the ul element).
+- **drgrpg-roomActions__list__item** - All the items in lists of room actions (this is the li element).
+- **drgrpg-huntButton** - Hunt button.
+- **drgrpg-huntButton--noHunting** - The hunt button when no monsters are available to hunt.
+
+#### Specific Room Action Lists
+
+- **drgrpg-roomActions__exit__header**
+- **drgrpg-roomActions__exit_list**
+- **drgrpg-roomActions__examine__header**
+- **drgrpg-roomActions__examine_list**
+- **drgrpg-roomActions__action__header**
+- **drgrpg-roomActions__action_list**
+- **drgrpg-roomActions__npc__header**
+- **drgrpg-roomActions__npc_list**
+
+### Combat Screen
+
+#### Combat Buttons
+- **drgrpg-combatButtons** - Container for the hunt, flee, and pause buttons.
+- **drgrpg-combatButtons__button** - All combat buttons.
+- **drgrpg-huntButton** - Hunt button.
+- **drgrpg-huntButton--noHunting** - The hunt button when no monsters are available to hunt.
+- **drgrpg-pauseButton** - Pause button.
+- **drgrpg-pauseButton--paused** - The pause button in a paused state.
+- **drgrpg-fleeButton** - Flee button.
+
+#### Combat Skills
+- **drgrpg-combatSkills__header** - The header for combat skills. Says "Use a Skill:" by default.
+- **drgrpg-combatSkills** - The list (ul element) of skills player can use in combat.
+- **drgrpg-combatSkills__skill** - The list items (li element) in the Combat Skills list.
+
+#### Enemies
