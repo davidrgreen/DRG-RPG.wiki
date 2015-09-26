@@ -2,7 +2,7 @@ Hello. The plugin is very much a work in progress, but I'll try to keep the docu
 
 ## Customizing Your Game
 Content for the game is created through the WordPress Dashboard, but the game itself can be customized in several ways.
-- Customizing CSS (includes a list of all CSS classes you should need)
+- Customizing CSS (includes a list of all CSS classes you should need, with a table of contents)
 - WordPress Hooks
   - [General Game](https://github.com/davidrgreen/DRG-RPG/wiki/WP-Hooks#general-game-filters)
   - [Combat Related](https://github.com/davidrgreen/DRG-RPG/wiki/WP-Hooks#combat-related-filters)
