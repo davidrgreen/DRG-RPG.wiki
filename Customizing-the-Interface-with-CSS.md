@@ -185,6 +185,19 @@ Player is shown all achievements, but if they have not earned the achievement th
 - **drgrpg-achievementList__content--new** - Content of a newly earned achievement.
 - **drgrpg-achievementList__content--unearned** - Content of an unearned achievement. This will be the placeholder defined in the JS. --- by default.
 
+## Room Environments
+Each room is assign an environment type, and that in turn assigns a CSS class to the page's body tag. This allows customizing the style of every element on the page based on the environment type the player is currently within. The CSS class format is drgrpg-environment-{name}
+
+- **drgrpg-environment-cave** - Cave
+- **drgrpg-environment-city** - City
+- **drgrpg-environment-Field** - Field
+- **drgrpg-environment-Forest** - Forest
+- **drgrpg-environment-indoors** - Indoors
+- **drgrpg-environment-sky** - Sky
+- **drgrpg-environment-snow** - Snow
+- **drgrpg-environment-space** - Space
+- **drgrpg-environment-underwater** - Underwater
+
 ## Notifications
 
 - **drgrpg-notifications** - Container for all notifications.
