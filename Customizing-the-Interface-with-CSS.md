@@ -140,3 +140,34 @@ The combat results are shown after a battle is completed. Different types of res
 - **drgrpg-combatResults__message--playerSkillUsed** - Message for player using a skill in combat.
 
 ### Items Screen
+
+#### Equipment List
+
+- **drgrpg-equipmentList__header** - Header above the equipment list.
+- **drgrpg-equipmentList__item__slot** - Name of the equipment slot.
+- **drgrpg-equipmentList__item__name** - Name of the equipped item.
+- **drgrpg-equipmentList__item__stats__label** - Label for all of equipped item's stats.
+- **drgrpg-equipmentList__item__stats__value** - Value of all of equipped item's stats.
+- **drgrpg-equipmentList__item__stats__attack__label** - Attack stat's label.
+- **drgrpg-equipmentList__item__stats__attack__value** - Attack stat's value.
+- **drgrpg-equipmentList__item__stats__defense__label** - Defense stat's label.
+- **drgrpg-equipmentList__item__stats__defense__value** - Defense stat's value.
+- **drgrpg-equipmentList__item__link** - All links shown beside an equipped item.
+- **drgrpg-equipmentList__item__unequip** - Unequip link.
+
+#### Items / Inventory List
+
+- **drgrpg-itemsList__header** - Header above the inventory list.
+- **drgrpg-itemsList** - List of all items (ul element).
+- **drgrpg-itemsList__item** - Individual items in inventory (li element).
+- **drgrpg-itemsList__item__count** - How many of this item are in player's inventory.
+- **drgrpg-itemsList__item__name** - Name of the item.
+- **drgrpg-itemsList__item__link** - All links shown beside the item.
+- **drgrpg-itemsList__item__equip** - Equip link.
+- **drgrpg-itemsList__item__drop** - Drop link.
+- **drgrpg-itemsList__item__stats__label** - Label for all of item's stats.
+- **drgrpg-itemsList__item__stats__value** - Value of all of item's stats.
+- **drgrpg-itemsList__item__stats__attack__label** - Attack stat's label.
+- **drgrpg-itemsList__item__stats__attack__value** - Attack stat's value.
+- **drgrpg-itemsList__item__stats__defense__label** - Defense stat's label.
+- **drgrpg-itemsList__item__stats__defense__value** - Defense stat's value.
