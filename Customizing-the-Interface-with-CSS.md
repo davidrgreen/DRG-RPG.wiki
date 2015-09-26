@@ -14,7 +14,7 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 - **drgrpg-mainMenu__journal**
 - **drgrpg-mainMenu__skills**
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ## Player Info
 - **drgrpg-playerInfo** - Container for the player identity and player stats sections.
@@ -26,7 +26,7 @@ In an effort to make styling the game interface easy I'm aiming to give everythi
 - **drgrpg-playerName** - Player's name.
 - **drgrpg-playerGuild** - Player's current guild and guild level. 
 
-[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#content)
+[back to top](https://github.com/davidrgreen/DRG-RPG/wiki/Customizing-the-Interface-with-CSS#wiki-content)
 
 ### Player Stats
 
