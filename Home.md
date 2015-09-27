@@ -10,4 +10,4 @@ Content for the game is created through the WordPress Dashboard, but the game it
   - [Item Related](https://github.com/davidrgreen/DRG-RPG/wiki/WP-Hooks#item-related-filters)
   - [Skill Related](https://github.com/davidrgreen/DRG-RPG/wiki/WP-Hooks#skill-related-filters)
 - [Customize Game Text with JavaScript](https://github.com/davidrgreen/DRG-RPG/wiki/Changing-Game-Text-with-JavaScript)
-- JavaScript hooks - I implemented a hooks system that is purposely similar to the WordPress hook system.
+- [JavaScript hooks](https://github.com/davidrgreen/DRG-RPG/wiki/JavaScript-Hooks) - A hooks system purposely similar to the WordPress hook system.
