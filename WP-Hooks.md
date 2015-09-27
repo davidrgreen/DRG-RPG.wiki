@@ -1,5 +1,5 @@
 # Filters
-The majority of the game's text is able to be changed through JavaScript, and all of it may be able to in the future, but for now some of the text must be changed with WordPress filters. They are all listed below with examples of their use.
+The majority of the game's text is able to be changed through JavaScript, and all of it may be able to in the future, but for now some of the text must be changed with WordPress filters. Combat can also be modified with filters. They are all listed below with examples of their use.
 
 In all the examples, make sure to change prefix_ to the function prefix you're using and 'text-domain' to your text domain.
 
