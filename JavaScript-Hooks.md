@@ -30,3 +30,5 @@ The game keeps a cache of the selectors it needs to make use of frequently in or
 ```js
 DRGRPG.getSelectors().$lookingAt.html( 'Oops. I just overwrote the main game window.' );
 ```
+
+DRGRPG.getSelectors() will return an object containing all the selectors. If you use that in your browser's dev console you can see all the selectors. When I have more time I will audit the selectors and list them here. When you see a selector name beginning with a $ it means that is a reference to a jQuery object.
