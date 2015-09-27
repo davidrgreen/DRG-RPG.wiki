@@ -21,7 +21,7 @@ if ( typeof DRGRPG != 'undefined' ) {
 All the following code examples would go where you see //Insert your code here.
 
 ## Configure the Interface's Text
-The DRGRPG.updateTranslation function will allow you to change the text shown in much of the game. The most basic use of it is simply replacing one string with another. After showing a few examples below, all the available strings will be listed along with their default values.
+The DRGRPG.updateTranslation method will allow you to change the text shown in much of the game. The most basic use of it is simply replacing one string with another. After showing a few examples below, all the available strings will be listed along with their default values.
 
 ### Most Basic Example
 
