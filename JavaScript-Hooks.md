@@ -1,4 +1,4 @@
-DRG RPG has a JavaScript hook system similar to WordPress. At certain points the game will encounter a hook, and if an action has been added to the hook it will execute the action.
+DRG RPG has a JavaScript hook system similar to WordPress. At certain points the game will encounter a hook, and if an action (function) has been added to the hook it will execute the action.
 
 ## Adding an Action to a Hook
 Actions are added with the DRGRPG.addAction method. It accepts two arguments - the name of a hook and a function. The most readable way to do this is to create your function and then pass it to the DRGRPG.addAction method like below.
