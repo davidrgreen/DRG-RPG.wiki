@@ -22,3 +22,11 @@ More hooks will be added after I test to confirm they are not negatively affecti
 - **roomUpdated** - Run if player has not moved but the game received updated room data.
 - **playerHealed** - Run when player's current HP increases for some reason (spell, item, natural healing).
 - **playerHurt** - Run when player's current HP is reduced.
+
+## Useful Methods
+### DRGRPG.getSelectors()
+The game keeps a cache of the selectors it needs to make use of frequently in order to improve performance. You can access this cache (but not write to it) with the DRGRPG.getSelectors() method. You may find it useful when using hooks.
+
+```js
+DRGRPG.getSelectors().$lookingAt.html( 'Oops. I just overwrote the main game window.' );
+```
